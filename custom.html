@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personnalisation - Le Journal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+
+    <header class="header border-bottom mb-3">
+        <div class="top-bar d-flex justify-content-between align-items-center px-3 py-1 bg-light">
+            <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-link text-secondary me-2" aria-label="Rechercher"><i class="bi bi-search"></i></button>
+                <nav class="nav d-none d-md-flex small">
+                    <a class="nav-link text-secondary py-0" href="#">BELGIQUE</a>
+                    <a class="nav-link text-secondary py-0" href="#">EUROPE</a>
+                    <a class="nav-link text-secondary py-0" href="#">MONDE</a>
+                    <a class="nav-link text-secondary py-0" href="#">NEDERLANDS</a>
+                    <a class="nav-link text-secondary py-0" href="#">FRANÇAIS</a>
+                </nav>
+            </div>
+            <div class="d-flex align-items-center">
+                <button class="btn btn-primary btn-sm me-2">S'ABONNER</button>
+                <button class="btn btn-outline-secondary btn-sm">CONNEXION</button>
+            </div>
+        </div>
+        <div class="middle-bar row my-2 align-items-center px-3">
+            <div class="col-lg-4 col-md-3 date-section small text-muted d-none d-md-block">
+                <div>Mercredi 9 Avril 2025</div>
+                <div>Les titres du jour</div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12 text-center logo">
+                <img src="media/logo.png" alt="Logo Le Journal" class="img-fluid" style="max-height: 50px;">
+            </div>
+            <div class="col-lg-4 col-md-3 stock-info small text-muted text-end d-none d-lg-block">
+                BEL 20 +0.45% <span class="text-success">&#9650;</span>
+            </div>
+        </div>
+        <div class="nav-bar d-flex justify-content-center border-top border-bottom">
+             <nav class="nav flex-wrap justify-content-center">
+                 <a class="nav-link text-dark" href="index.html">Actualités</a>
+                 <a class="nav-link text-dark" href="#">Politique</a>
+                 <a class="nav-link text-dark" href="#">Économie</a>
+                 <a class="nav-link text-dark" href="#">Technologie</a>
+                 <a class="nav-link text-dark" href="#">Culture</a>
+                 <a class="nav-link text-dark" href="#">Opinion</a>
+                 <a class="nav-link text-dark" href="#">Sport</a>
+                 <a class="nav-link text-dark" href="#">Podcast</a>
+                 <a class="nav-link text-dark" href="#">Vidéo</a>
+                 <a class="nav-link text-dark" href="#">Météo</a>
+                 <a class="nav-link text-dark" href="#">Plus</a>
+             </nav>
+        </div>
+        <div class="live-bar d-none d-md-flex bg-danger text-white small px-3 py-1">
+            <span class="live-indicator fw-bold me-3">EN DIRECT</span>
+            <a href="#" class="text-white text-decoration-none me-3">Résultats Élections Locales</a>
+            <a href="#" class="text-white text-decoration-none">Rapport Marchés Européens</a>
+        </div>
+    </header>
+    <div class="main-content-area">
+
+        <aside class="sidebar-1">
+            <h4 class="mb-3 h5">Options Texte & Titres</h4>
+            <form>
+                <div class="form-group">
+                    <label for="font-style-select">Style Texte Normal:</label>
+                    <select id="font-style-select" name="font_style" class="form-select form-select-sm">
+                        <option value="normal">Normal</option>
+                        <option value="italic">Italique</option>
+                        <option value="bold">Gras</option> </select>
+                </div>
+
+                 <div class="form-group">
+                    <label for="text-color-picker">Couleur Texte Normal:</label>
+                    <input type="color" class="form-control form-control-color form-control-sm" id="text-color-picker" name="text_color" value="#212529" title="Choisir couleur texte normal">
+                </div>
+
+                <div class="form-group">
+                    <label for="font-family-select">Famille de Police:</label>
+                    <select id="font-family-select" name="font_family" class="form-select form-select-sm">
+                        <option value="system-ui, sans-serif">Système par Défaut</option>
+                        <option value="Georgia, serif">Serif (Georgia)</option>
+                        <option value="Arial, sans-serif">Sans-Serif (Arial)</option>
+                        <option value="Courier New, monospace">Monospace (Courier)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="heading-color-picker">Couleur des Titres (h1-h6):</label>
+                    <input type="color" class="form-control form-control-color form-control-sm" id="heading-color-picker" name="heading_color" value="#0d6efd" title="Choisir couleur des titres"> </div>
+                </form>
+        </aside>
+
+        <aside class="sidebar-2">
+            <h4 class="mb-3 h5">Options Mise en Page</h4>
+            <form>
+                <div class="form-group">
+                    <label for="line-height-input">Hauteur de Ligne:</label>
+                    <input type="number" class="form-control form-control-sm" id="line-height-input" name="line_height" step="0.1" value="1.6" min="1.2" max="2.5">
+                </div>
+
+                <div class="form-group">
+                    <label for="border-radius-slider">Arrondi des Bordures (px):</label>
+                    <input type="range" class="form-range" id="border-radius-slider" name="border_radius" min="0" max="25" value="4" step="1" oninput="document.getElementById('border-radius-value').textContent = this.value + 'px'">
+                    <span class="range-value" id="border-radius-value">4px</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="border-width-slider">Épaisseur des Bordures (px):</label>
+                    <input type="range" class="form-range" id="border-width-slider" name="border_width" min="0" max="5" value="1" step="1" oninput="document.getElementById('border-width-value').textContent = this.value + 'px'">
+                    <span class="range-value" id="border-width-value">1px</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="hyphens-select">Césure des Mots:</label>
+                    <select id="hyphens-select" name="hyphens" class="form-select form-select-sm">
+                        <option value="none">Aucune</option>
+                        <option value="auto">Automatique</option>
+                    </select>
+                </div>
+                 </form>
+        </aside>
+
+        <main class="main-column">
+            <h2 class="h4">Prévisualisation de l'Article</h2>
+            <p class="text-muted small mb-3">L'article ci-dessous montre l'apparence avec les options sélectionnées (simulation statique).</p>
+            <hr class="mb-4">
+
+            <div class="row justify-content-center">
+                <div class="col-lg-11">
+                    <article class="article-content news-article">
+                        <p class="text-primary small mb-1 article-category">Cinéma belge</p>
+
+                        <h1 class="display-6 fw-bold mb-3">Ces coins de Belgique dont le cinéma raffole</h1>
+
+                        <figure class="figure mb-3">
+                             <img src="media/image.jpg" class="figure-img img-fluid rounded" alt="Lieu de tournage en Belgique mis en avant dans l'article">
+                            <figcaption class="figure-caption text-end small">© Versus Production</figcaption>
+                        </figure>
+
+                        <div class="d-flex flex-wrap justify-content-between text-muted small mb-4 article-meta">
+                            <span>
+                                <i class="bi bi-clock me-1"></i>il y a 4 heures
+                            </span>
+                            <span>Par Adrien Corbeel</span>
+                        </div>
+
+                        <p class="lead mb-4">
+                            De nombreux tournages se déroulent en Belgique. Petit tour des lieux les plus prisés par le septième art.
+                        </p>
+
+                        <div class="article-body">
+                            <h2 class="h4">Les Ardennes</h2>
+                            <p>
+                                Les forêts immenses et les collines pentues des Ardennes belges inspirent de nombreux cinéastes. C’est bien simple, on ne compte plus les films qui s’y déroulent, ou l’utilisent comme décor. Parmi tous les longs et courts-métrages existants, on peut notamment citer "Les Géants". Le drame de Bouli Lanners place trois adolescents désœuvrés dans son cadre ardennais. Livrés à eux-mêmes, les 3 garçons se retrouvent emportés, et nous avec, dans une grande aventure.
+                            </p>
+                            <p>
+                                Le cinéaste belge Robin Pront semble lui aussi avoir été inspiré par la région, puisqu’il a décidé de baptiser son premier long-métrage "D’Ardennen". Sorti en 2016, ce thriller poisseux fait des Ardennes le cadre fatidique de son drame criminel.
+                            </p>
+
+                            <h2 class="h4">La Gare de Liège</h2>
+                            <p>
+                                Le saviez-vous ? La Gare de Liège-Guillemins apparaît dans le premier volet des "Gardiens de la Galaxie" ! Le dôme de Calatrava a tapé dans l’œil du studio Marvel, qui a intégré l’architecture futuriste de la gare au décor de planète Xandar, où les antihéros du film se rencontrent. Mais attention : ni Chris Pratt ni Zoe Saldana ne se sont rendus sur place. Ce sont les équipes des effets spéciaux qui ont scanné l’ensemble de la structure. On aperçoit aussi brièvement la gare dans le film de science-fiction "Gemini Man" où Will Smith joue un double rôle. Là non plus, le tournage ne s’est pas fait en Belgique.
+                            </p>
+                            <p>
+                                En revanche, Jean Dujardin s’est bien rendu à Liège pour tourner une scène de la comédie "Un homme à la hauteur", tout comme Daniel Brühl, dans une séquence du thriller "Le Cinquième Pouvoir" sur Julian Assange. Dans ce dernier film, la gare "joue son propre rôle" : les personnages sont bien dans la station de trains de la cité ardente plutôt que sur une autre planète.
+                            </p>
+
+                            <h2 class="h4">Bruges</h2>
+                            <p>
+                                Impossible de parler des lieux de cinéma en Belgique sans parler de Bruges. Et impossible de parler de Bruges, sans parler de "Bons Baisers de Bruges", la comédie criminelle mélancolique portée par Colin Farrell, Brendan Gleeson et Ralph Fiennes. C’est dans cette célèbre ville belge que leurs personnages de tueurs vont se réfugier après une mission ratée. La visite de la Venise du Nord par ces touristes accidentels joue merveilleusement avec le cadre mystérieux et pittoresque de la ville.
+                            </p>
+                            <p>
+                                On peut également citer "Au Risque de se Perdre", mélodrame de 1958 avec Audrey Hepburn, dans lequel celle-ci joue une nonne dans un couvent brugeois, mais aussi la comédie de science-fiction bollywoodienne "PK", qui a été un énorme succès en Inde, ou encore la série britannique "The White Queen".
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+             </main>
+
+    </div> <footer class="footer container-fluid bg-dark text-light pt-5 pb-3 mt-4">
+         <div class="row mb-4 px-md-5">
+             <div class="col-12 footer-logo text-center mb-4">
+                  <img src="media/logo-white.png" alt="Logo Le Journal Blanc" style="max-height: 40px;"> </div>
+         </div>
+
+         <div class="row px-md-5">
+             <div class="col-6 col-md-2">
+                 <h6 class="text-uppercase small">Actualités</h6>
+                 <ul class="small">
+                     <li><a href="#" class="text-light text-decoration-none">Page d'accueil</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Monde</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Politique</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Belgique</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Éducation</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Sports</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Économie</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Technologie</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Science</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Météo</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Grands Récits</a></li>
+                     <li><a href="#" class="text-light text-decoration-none">Nécrologies</a></li>
+                 </ul>
+             </div>
+             <div class="col-6 col-md-2">
+                 <h6 class="text-uppercase small">Arts</h6>
+                  <ul class="small">
+                      <li><a href="#" class="text-light text-decoration-none">Critiques Littéraires</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Meilleures Ventes</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Danse</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Cinéma</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Musique</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Culture Pop</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Télévision</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Théâtre</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Arts Visuels</a></li>
+                  </ul>
+             </div>
+             <div class="col-6 col-md-2 mt-3 mt-md-0">
+                  <h6 class="text-uppercase small">Style de Vie</h6>
+                  <ul class="small">
+                      <li><a href="#" class="text-light text-decoration-none">Santé</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Bien-être</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Gastronomie</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Critiques de Restaurants</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Amour</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Voyages</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Style</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Mode</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Immobilier</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Magazine T</a></li>
+                  </ul>
+             </div>
+             <div class="col-6 col-md-2 mt-3 mt-md-0">
+                 <h6 class="text-uppercase small">Opinion</h6>
+                  <ul class="small">
+                      <li><a href="#" class="text-light text-decoration-none">Opinion du Jour</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Éditorialistes</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Éditoriaux</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Tribunes Libres</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Op-Docs</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Courrier des Lecteurs</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Opinion du Dimanche</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Vidéos d'Opinion</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Audios d'Opinion</a></li>
+                  </ul>
+             </div>
+             <div class="col-6 col-md-2 mt-3 mt-md-0">
+                  <h6 class="text-uppercase small">Plus</h6>
+                  <ul class="small">
+                      <li><a href="#" class="text-light text-decoration-none">Audio</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Jeux</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Cuisine</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Shopping</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Sportif</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Emplois</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Vidéo</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Graphiques</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Tendances</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Événements en Direct</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Corrections</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Espace Lecteurs</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Archives</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Réseau Éducatif</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">École du Journal</a></li>
+                  </ul>
+             </div>
+             <div class="col-6 col-md-2 mt-3 mt-md-0">
+                 <h6 class="text-uppercase small">Compte</h6>
+                  <ul class="small">
+                      <li><a href="#" class="text-light text-decoration-none">S'abonner</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Gérer Mon Compte</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Livraison à Domicile</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Abonnements Cadeaux</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Abonnements Groupe</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Articles Cadeaux</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Newsletters Email</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Licences</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Édition Réplique</a></li>
+                      <li><a href="#" class="text-light text-decoration-none">Boutique</a></li>
+                  </ul>
+             </div>
+         </div>
+
+         <hr class="border-secondary my-4">
+
+         <div class="row footer-bottom-bar align-items-center px-md-5 small">
+             <div class="col-12 d-flex flex-wrap justify-content-center text-center">
+                  <span class="text-secondary me-3">&copy; 2025 La Compagnie Placeholder</span>
+                  <a href="#" class="text-secondary me-3">Nous Contacter</a>
+                  <a href="#" class="text-secondary me-3">Accessibilité</a>
+                  <a href="#" class="text-secondary me-3">Travailler avec nous</a>
+                  <a href="#" class="text-secondary me-3">Publicité</a>
+                  <a href="#" class="text-secondary me-3">Studio Marque T</a>
+                  <a href="#" class="text-secondary me-3">Vos Choix Publicitaires</a>
+                  <a href="#" class="text-secondary me-3">Politique de Confidentialité</a>
+                  <a href="#" class="text-secondary me-3">Conditions de Service</a>
+                  <a href="#" class="text-secondary me-3">Conditions de Vente</a>
+                  <a href="#" class="text-secondary me-3">Plan du Site</a>
+                  <a href="#" class="text-secondary me-3">Aide</a>
+                  <a href="#" class="text-secondary me-3">Abonnements</a>
+             </div>
+              <div class="col-12 text-center mt-2">
+                  <a href="#" class="text-secondary">Gérer les Préférences de Confidentialité</a>
+              </div>
+         </div>
+
+     </footer>
+
+    </body>
+</html>

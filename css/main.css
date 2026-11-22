@@ -1,0 +1,298 @@
+
+body {
+    font-family: Carlito, sans-serif;
+    margin: 0;
+    color: #212529; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Carlito, sans-serif; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+html, body {
+    margin: 0;
+}
+
+.header {
+    background-color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+.header .top-bar,
+.header .middle-bar,
+.header .nav-bar,
+.header .live-bar {
+    padding: 0.25rem 0;
+    font-family: Carlito, sans-serif; 
+}
+
+.header .top-bar {
+    font-size: 0.8rem;
+}
+.header .top-bar .nav-link {
+    padding: 0.25rem 0.5rem;
+    color: #6c757d;
+}
+.header .middle-bar {
+    align-items: center;
+}
+.header .date-section {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+.header .logo {
+    min-height: 48px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header .logo img {
+     max-height: 45px;
+     width: auto;
+}
+.header .stock-info {
+    font-size: 0.8rem;
+    text-align: right;
+    color: #6c757d;
+}
+.header .nav-bar {
+    border-top: 1px solid #dee2e6;
+    border-bottom: 1px solid #dee2e6;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0;
+}
+ .header .nav-bar .nav-link {
+    color: #212529;
+    font-weight: 500;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.9rem;
+    font-family: Carlito, sans-serif; 
+ }
+ .header .nav-bar .nav-link:hover {
+     
+     color: #0056b3; 
+     text-decoration: underline;
+ }
+.header .live-bar {
+    font-size: 0.8rem;
+    font-weight: bold;
+    font-family: Carlito, sans-serif; 
+}
+.header .live-bar .live-indicator {
+    
+    color: red; 
+    margin-right: 0.5rem;
+}
+.header .live-bar a {
+    color: #212529;
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+
+.footer {
+    background-color: #ffffff; 
+    padding: 2rem 1rem 1rem 1rem; 
+    margin-top: 3rem; 
+    
+    border-top: 1px solid #dee2e6;
+}
+.footer .footer-logo img {
+     max-height: 30px; 
+     width: auto;
+}
+.footer h6 {
+    font-weight: bold;
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    font-family: Carlito, sans-serif; 
+    
+    color: #212529; 
+}
+.footer ul {
+    padding-left: 0; 
+    list-style: none; 
+    margin-bottom: 1.5rem; 
+}
+.footer ul li {
+    margin-bottom: 0.4rem; 
+}
+.footer ul li a {
+    color: #343a40; 
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-family: Carlito, sans-serif; 
+}
+.footer ul li a:hover {
+    
+    text-decoration: underline;
+    color: #0056b3; 
+}
+.footer .footer-bottom-bar {
+    font-size: 0.75rem; 
+    color: #6c757d; 
+    padding-top: 1rem;
+    font-family: Carlito, sans-serif; 
+}
+.footer .footer-bottom-bar a {
+    color: #6c757d;
+    text-decoration: none;
+    margin: 0 0.5rem; 
+}
+ .footer .footer-bottom-bar a:hover {
+    
+    text-decoration: underline;
+    color: #343a40; 
+ }
+
+.main-container {
+    padding-left: 0;
+    padding-right: 0;
+}
+.main-row {
+    flex-wrap: wrap;
+}
+.sidebar-1, .sidebar-2 {
+    padding: 1rem;
+}
+.main-content {
+    padding: 1.5rem;
+}
+.sidebar-1 {
+     border-right: 1px solid #dee2e6;
+     font-size: 0.8rem;
+     line-height: 1.3;
+}
+.sidebar-2 {
+    border-left: 1px solid #dee2e6;
+    font-size: 0.85rem;
+}
+
+.news-article h1, 
+.news-article h2,
+.news-article h3,
+.news-article h4,
+.news-article h5, 
+.news-article h6 { 
+    margin-top: 1rem; 
+    margin-bottom: 0.5rem;
+    font-family: Carlito, sans-serif; 
+}
+.news-article p {
+    font-size: 0.95rem; 
+    color: #343a40;
+    font-family: Georgia, serif; 
+    line-height: 1.6; 
+}
+.news-article .lead {
+    font-size: 1.15rem; 
+    font-family: Georgia, serif; 
+}
+.read-time {
+    font-size: 0.8rem;
+    color: #6c757d;
+    text-transform: uppercase;
+    font-family: Carlito, sans-serif; 
+}
+.update-badge {
+    display: inline-block;
+    background-color: #6c757d;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    font-size: 0.7rem;
+    margin-left: 5px;
+    font-family: Carlito, sans-serif; 
+}
+
+.sidebar-2 .caption {
+    font-size: 0.75rem;
+    color: #6c757d;
+    text-align: center;
+    margin-top: 0.25rem;
+    font-family: Carlito, sans-serif; 
+}
+.sidebar-2 h5 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 0.75rem;
+    margin-bottom: 0.25rem;
+    font-family: Carlito, sans-serif; 
+}
+.sidebar-2 p {
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+    font-family: Georgia, serif; 
+}
+.sidebar-2 .bottom-snippet p {
+     font-size: 0.75rem;
+     margin-bottom: 0.25rem;
+     line-height: 1.2;
+     margin-top: 0.25rem;
+     font-family: Carlito, sans-serif; 
+}
+.sidebar-2 .bottom-snippet .read-time {
+     font-size: 0.7rem;
+     font-family: Carlito, sans-serif; 
+}
+.sidebar-nav {
+    text-align: center;
+    margin-top: 1rem;
+}
+.sidebar-nav .btn {
+    padding: 0.1rem 0.4rem; 
+    font-size: 0.9rem;
+    font-family: Carlito, sans-serif; 
+    
+    background-color: cyan;
+    color: white; 
+    border: 1px solid cyan;
+    border-radius: 0.25rem; 
+    cursor: pointer; 
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out; 
+}
+.sidebar-nav .btn:hover {
+    
+    background-color: darkcyan;
+    border-color: darkcyan;
+}
+
+.sidebar-1 .sidebar-headline {
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+    margin-top: 0.5rem;
+    font-family: Carlito, sans-serif; 
+}
+ .sidebar-1 p {
+     font-size: 0.8rem;
+     margin-bottom: 0.25rem;
+     font-family: Georgia, serif; 
+ }
+.sidebar-1 .read-time {
+    font-size: 0.7rem;
+    font-family: Carlito, sans-serif; 
+}
+
+.article-meta span {
+    display: inline-flex; 
+    align-items: center;
+    font-family: Carlito, sans-serif; 
+}
+
+h1 {
+    font-size: 2rem; 
+    font-family: Carlito, sans-serif;
+    margin-bottom: 1rem;
+}

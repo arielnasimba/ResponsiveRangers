@@ -1,0 +1,16 @@
+color : cyan
+seriffont : Georgia
+sansfont : Carlito
+
+éléments du formulaire de customisation, menu latéral 1 :
+    - option de police du texte normal (normal, bold, italic)
+    - couleur du texte normal
+    - famille de police
+    - couleur des titres
+
+éléments du formulaire de customisation, menu latéral 2 :
+    - hauteur de ligne
+    - arrondi des bordures
+    - épaisseur des bordures
+    - césure dans les mots
+
